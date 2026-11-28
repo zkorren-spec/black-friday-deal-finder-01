@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealForge — Black Friday 2026 Deal Finder</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg class="mark" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><rect x="6" y="26" width="36" height="16" rx="3" fill="#f5a623"/><path d="M14 26 L24 10 L30 10 L22 26 Z" fill="#e8edf3"/><circle cx="34" cy="34" r="4" fill="#0f141b"/><text x="34" y="37" text-anchor="middle" font-size="7" font-weight="700" fill="#f5a623">$</text></svg>
+    <div>
+      <h1>DealForge</h1>
+      <p class="tag">Black Friday 2026 &middot; 28 deals, checked 28 Nov 2026</p>
+    </div>
+  </div>
+  <div class="searchwrap">
+    <input id="search" type="search" placeholder="Search a product, e.g. AirPods, TV, LEGO&hellip;" aria-label="Search deals">
+  </div>
+</header>
+<nav class="filters" aria-label="Filters">
+  <div class="chips" id="cats"></div>
+  <label>Store
+    <select id="store"><option value="">All stores</option></select>
+  </label>
+  <label>Min discount
+    <select id="mindisc">
+      <option value="0">Any</option>
+      <option value="20">20%+</option>
+      <option value="30">30%+</option>
+      <option value="40">40%+</option>
+      <option value="50">50%+</option>
+    </select>
+  </label>
+  <label>Sort
+    <select id="sort">
+      <option value="score">Best score</option>
+      <option value="pct">Biggest % off</option>
+      <option value="saved">Biggest saving</option>
+      <option value="price">Lowest price</option>
+    </select>
+  </label>
+</nav>
+<main id="app"></main>
+<footer>
+  <p>Prices read 28 Nov 2026 at the store named, or in The Shortcut, BeeBulletin, TradingView or 9to5Toys. Discount = (usual &minus; sale) / usual. Verdicts: NEW LOW = lowest price ever recorded &middot; STRONG = 40%+ off or $200+ saved &middot; SOLID = 20&ndash;39% &middot; ROUTINE = under 20% or a small saving.</p>
+  <p>DealForge is an independent finder. Store names belong to their owners. Links go straight to the store, no middleman.</p>
+</footer>
+</body>
+</html>
